@@ -2,7 +2,7 @@
 
 Nela temos todas as funções CRUD para produtos, categorias e estoque.
 
-* Utilizado mysql como banco de dados.
+* Utilizado Mysql como banco de dados.
 * Sequelize como ORM.
 * Postman para teste e documentação das requisições.
 
